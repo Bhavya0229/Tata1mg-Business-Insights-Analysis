@@ -87,7 +87,7 @@ The project covers the following 13 business requirements:
 | File | Description |
 |---|---|
 | `Tata1mg_Analysis.sql` | SQL queries developed to address all 13 business requirements. |
-| `Tata1mg_Findings.docx` | Final findings report containing key observations, business implications and recommendations. |
+| `Tata1mg_Findings.pdf` | Final findings report containing key observations, business implications and recommendations. |
 | `README.md` | Project overview, tools, analysis scope and key findings. |
 
 ## Key Learnings
